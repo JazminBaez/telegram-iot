@@ -1,0 +1,1 @@
+# Ignorar node_modulesnode_modules/# Archivos .env (variables sensibles).env# Archivos compilados*.class*.exe# Logs*.log# Carpeta builddist/build/# Archivos del sistema.DS_StoreThumbs.db
